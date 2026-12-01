@@ -25,38 +25,19 @@ SplitMate is a Java console application for friends and roommates. It helps user
 
 ## Requirements
 
-- Java Development Kit (JDK) 21, the version used for testing.
-- IntelliJ IDEA or a terminal with `java` and `javac` available.
-- No external libraries, database, or internet connection required to run the program.
-- Main class: `SplitMate` (`SplitMate.java`).
-- No input file is required for a new session.
+- IntelliJ IDEA.
+- JDK 25, as selected in the project's IntelliJ settings. The tests reported in the presentation used JDK 21.
+- No external libraries are needed.
+- Main class: `SplitMate.java`.
+- No data file is needed to start a new session.
 
-## Compile and Run
+## How to Run in IntelliJ IDEA
 
-### IntelliJ IDEA
-
-1. Open the project and select JDK 21 as the project SDK.
-2. If needed, mark `src` (or `SourceCode` in the submission ZIP) as a Sources Root.
-3. Open `SplitMate.java` and run its `main()` method.
-4. Use the main menu in the Run console.
-
-### Terminal (macOS/Linux)
-
-From the root of the GitHub repository:
-
-```bash
-mkdir -p out
-javac -d out src/*.java
-java -cp out SplitMate
-```
-
-For the final submission ZIP, extract it and open the directory containing `SourceCode` instead. Run:
-
-```bash
-mkdir -p out
-javac -d out SourceCode/*.java
-java -cp out SplitMate
-```
+1. Open the SplitMate project in IntelliJ IDEA.
+2. Check that a JDK is selected in Project Structure and that the folder containing the Java files is marked as a Sources Root.
+3. Open `SplitMate.java`.
+4. Click the green Run button next to the `main` method. IntelliJ IDEA compiles and runs the program.
+5. Enter your choices in the Run console.
 
 ## Main Menu
 
@@ -159,7 +140,7 @@ Leo pays Maya: $9.02
 - The program loads records into temporary lists and validates them before replacing the current records. If loading fails validation, the current records are kept.
 - Saving overwrites the existing `splitmate.txt`. Users must save manually before exiting to keep their changes.
 
-If a sample `splitmate.txt` is provided in the submission's `DataFiles` folder, copy it to the program's working directory before choosing option `8`. When using the terminal instructions above, the working directory is the directory from which the `java` command is run. In IntelliJ IDEA, check the Working directory field in the Run Configuration.
+To load a sample `splitmate.txt` file, place it in the working directory of the project before choosing option `8`. You can check this location under Run > Edit Configurations in IntelliJ IDEA.
 
 ## Project Files
 
@@ -176,7 +157,7 @@ If a sample `splitmate.txt` is provided in the submission's `DataFiles` folder, 
 
 ## Testing
 
-The source code at GitHub commit `83a2fa9` was tested with JDK 21. The following results were recorded during testing. Monetary amounts are in USD.
+The following test cases and results are documented in our project presentation. All monetary amounts are in USD.
 
 | Test | Expected result | Actual result | Status |
 | --- | --- | --- | --- |
